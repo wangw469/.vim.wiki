@@ -2,6 +2,9 @@
 git config --global http.proxy http://userName:password@127.0.0.1:9900
 
 mkdir -p ~/.vim/autoload ~/.vim/bundle && \
+curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
+
+mkdir -p ~/.vim/autoload ~/.vim/bundle && \
 cd ~/.vim && git clone https://github.com/tpope/vim-pathogen.git
 
 cd ~/.vim/bundle
