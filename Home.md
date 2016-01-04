@@ -20,3 +20,6 @@ git clone https://github.com/easymotion/vim-easymotion
 
 cd ~/.vim/bundle
 git clone https://github.com/vim-scripts/vim-auto-save
+
+git clone https://github.com/bronson/vim-trailing-whitespace.git
+git clone https://github.com/godlygeek/tabular
