@@ -1,5 +1,6 @@
 ````
 git config --global http.proxy http://userName:password@127.0.0.1:9900
+apt-cyg mirror http://mirrors.sohu.com/cygwin/
 
 mkdir -p ~/.vim/autoload ~/.vim/bundle && \
 curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
