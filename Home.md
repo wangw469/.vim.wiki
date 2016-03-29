@@ -2,6 +2,9 @@
 git config --global http.proxy http://userName:password@127.0.0.1:9900
 apt-cyg mirror http://mirrors.sohu.com/cygwin/
 
+export LANG='en_GB.UTF-8'
+export TERM=xterm-256color
+
 mkdir -p ~/.vim/autoload ~/.vim/bundle && \
 curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
 cd ~/.vim/bundle && git clone https://github.com/rking/ag.vim ag
