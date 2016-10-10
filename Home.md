@@ -8,6 +8,9 @@ export TERM=xterm-256color
 install Homebrew
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew install macvim --override-system-vim
+brew install ag
+brew tap aykamko/tag-ag
+brew install tag-ag
 
 mkdir -p ~/.vim/autoload ~/.vim/bundle && \
 curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
