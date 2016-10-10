@@ -5,6 +5,9 @@ apt-cyg mirror http://mirrors.sohu.com/cygwin/
 export LANG='en_GB.UTF-8'
 export TERM=xterm-256color
 
+install Homebrew
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
 mkdir -p ~/.vim/autoload ~/.vim/bundle && \
 curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
 cd ~/.vim/bundle && git clone https://github.com/rking/ag.vim ag
