@@ -15,3 +15,4 @@ git clone https://github.com/vim-scripts/vim-auto-save
 git clone https://github.com/bronson/vim-trailing-whitespace.git
 git clone https://github.com/godlygeek/tabular
 git clone https://github.com/bling/vim-airline
+git clone git://github.com/tpope/vim-fugitive.git
