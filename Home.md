@@ -5,6 +5,8 @@ apt-cyg mirror http://mirrors.sohu.com/cygwin/
 export LANG='en_GB.UTF-8'
 export TERM=xterm-256color
 
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+
 install Homebrew
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew install macvim --override-system-vim
