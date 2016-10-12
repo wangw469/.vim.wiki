@@ -1,5 +1,7 @@
 ````
 git config --global http.proxy http://userName:password@127.0.0.1:9900
+git config --global http.proxy 'socks5://127.0.0.1:7070'
+git config --global https.proxy 'socks5://127.0.0.1:7070'
 apt-cyg mirror http://mirrors.sohu.com/cygwin/
 
 export LANG='en_GB.UTF-8'
